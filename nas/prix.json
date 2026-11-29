@@ -1,220 +1,244 @@
 {
- "maj": "2026-11-28",
- "recommandation": "Commencer par les 2 disques : l'IronWolf 4 To à 209,90 € chez Alternate est dans le repère (205 – 220 €) ; la RAM, à 299 €, est à attendre.",
- "composants": [
-  {
-   "id": "disques-4to",
-   "etape": 1,
-   "nom": "Disques 4 To CMR",
-   "quantite": 2,
-   "meilleur": {
-    "prix": 209.9,
-    "marchand": "Alternate.be",
-    "modele": "Seagate IronWolf 4 To ST4000VN006",
-    "lien": "https://www.alternate.be/listing.xhtml?q=ST4000VN006",
-    "fiabilite": 4
-   },
-   "ancien_prix_affiche": null,
-   "plus_bas_30j": null,
-   "mediane_90j": null,
-   "verdict": "neutre",
-   "tendance": "stable",
-   "avis": "IronWolf à 209,90 € chez Alternate, dans le repère ; Coolblue 237 €, LDLC 259,95 €, et Bol ne le vend plus lui-même (230 € chez un vendeur partenaire, exclu). Pas encore assez d'historique pour juger une promo, mais le prix est correct pour l'étape 1 : acheter sans attendre.",
-   "historique": [
+  "maj": "2026-11-29",
+  "recommandation": "Commencer par les 2 disques : l'IronWolf 4 To à 209,90 € chez Alternate est dans le repère (205 – 220 €) ; la RAM, à 299 €, est à attendre.",
+  "composants": [
     {
-     "date": "2026-11-26",
-     "prix": 209.9,
-     "marchand": "Alternate.be",
-     "source": "veille"
+      "id": "disques-4to",
+      "etape": 1,
+      "nom": "Disques 4 To CMR",
+      "quantite": 2,
+      "meilleur": {
+        "prix": 209.9,
+        "marchand": "Alternate.be",
+        "modele": "Seagate IronWolf 4 To ST4000VN006",
+        "lien": "https://www.alternate.be/listing.xhtml?q=ST4000VN006",
+        "fiabilite": 4
+      },
+      "ancien_prix_affiche": null,
+      "plus_bas_30j": null,
+      "mediane_90j": null,
+      "verdict": "neutre",
+      "tendance": "stable",
+      "avis": "IronWolf à 209,90 € chez Alternate, dans le repère ; Coolblue 237 €, LDLC 259,95 €, et Bol ne le vend plus lui-même (230 € chez un vendeur partenaire, exclu). Pas encore assez d'historique pour juger une promo, mais le prix est correct pour l'étape 1 : acheter sans attendre.",
+      "historique": [
+        {
+          "date": "2026-11-26",
+          "prix": 209.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-27",
+          "prix": 209.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-29",
+          "prix": 209.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        }
+      ],
+      "seconde_chance": null,
+      "autres_offres": [
+        {
+          "prix": 237.0,
+          "marchand": "Coolblue.be",
+          "fiabilite": 4,
+          "lien": "https://www.coolblue.be/fr/produit/905240/seagate-ironwolf-4-to.html",
+          "verifie": true
+        },
+        {
+          "prix": 259.95,
+          "marchand": "LDLC.be",
+          "fiabilite": 4.5,
+          "lien": "https://www.ldlc.com/fr-be/fiche/PB00494230.html",
+          "verifie": true
+        }
+      ]
     },
     {
-     "date": "2026-11-27",
-     "prix": 209.9,
-     "marchand": "Alternate.be",
-     "source": "veille"
-    }
-   ],
-   "seconde_chance": null,
-   "autres_offres": [
-    {
-     "prix": 237.0,
-     "marchand": "Coolblue.be",
-     "fiabilite": 4,
-     "lien": "https://www.coolblue.be/fr/produit/905240/seagate-ironwolf-4-to.html",
-     "verifie": true
+      "id": "onduleur",
+      "etape": 2,
+      "nom": "Onduleur",
+      "quantite": 1,
+      "meilleur": {
+        "prix": 109.9,
+        "marchand": "Alternate.be",
+        "modele": "APC Back-UPS BX750MI (4 prises IEC)",
+        "lien": "https://www.alternate.be/listing.xhtml?q=APC+Back-UPS+BX750MI",
+        "fiabilite": 4
+      },
+      "ancien_prix_affiche": null,
+      "plus_bas_30j": null,
+      "mediane_90j": null,
+      "verdict": "neutre",
+      "tendance": "stable",
+      "avis": "APC BX750MI (prises IEC) à 109,90 € chez Alternate, haut du repère 100 – 110 €. Amazon.com.be l'affiche à 96,01 € vendu par Amazon mais en rupture : à guetter s'il revient en stock. LDLC : 129,95 €.",
+      "historique": [
+        {
+          "date": "2026-11-26",
+          "prix": 109.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-27",
+          "prix": 109.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-29",
+          "prix": 109.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        }
+      ],
+      "seconde_chance": null,
+      "autres_offres": [
+        {
+          "prix": 129.95,
+          "marchand": "LDLC.be",
+          "fiabilite": 4.5,
+          "lien": "https://www.ldlc.com/fr-be/fiche/PB00406838.html",
+          "verifie": true
+        }
+      ]
     },
     {
-     "prix": 259.95,
-     "marchand": "LDLC.be",
-     "fiabilite": 4.5,
-     "lien": "https://www.ldlc.com/fr-be/fiche/PB00494230.html",
-     "verifie": true
-    }
-   ]
-  },
-  {
-   "id": "onduleur",
-   "etape": 2,
-   "nom": "Onduleur",
-   "quantite": 1,
-   "meilleur": {
-    "prix": 109.9,
-    "marchand": "Alternate.be",
-    "modele": "APC Back-UPS BX750MI (4 prises IEC)",
-    "lien": "https://www.alternate.be/listing.xhtml?q=APC+Back-UPS+BX750MI",
-    "fiabilite": 4
-   },
-   "ancien_prix_affiche": null,
-   "plus_bas_30j": null,
-   "mediane_90j": null,
-   "verdict": "neutre",
-   "tendance": "stable",
-   "avis": "APC BX750MI (prises IEC) à 109,90 € chez Alternate, haut du repère 100 – 110 €. Amazon.com.be l'affiche à 96,01 € vendu par Amazon mais en rupture : à guetter s'il revient en stock. LDLC : 129,95 €.",
-   "historique": [
-    {
-     "date": "2026-11-26",
-     "prix": 109.9,
-     "marchand": "Alternate.be",
-     "source": "veille"
+      "id": "ssd",
+      "etape": 3,
+      "nom": "SSD NVMe 1 To",
+      "quantite": 1,
+      "meilleur": {
+        "prix": 149.9,
+        "marchand": "Alternate.be",
+        "fiabilite": 4,
+        "modele": "Kingston NV3 1 To SNV3S/1000G",
+        "lien": "https://www.alternate.be/listing.xhtml?q=SNV3S%2F1000G"
+      },
+      "ancien_prix_affiche": 159.9,
+      "plus_bas_30j": null,
+      "mediane_90j": null,
+      "verdict": "neutre",
+      "tendance": "hausse",
+      "avis": "Amazon.com.be ne vend plus lui-même le Crucial P310 (seulement des vendeurs tiers dès 199,90 €) : le meilleur prix vérifié repasse au Kingston NV3 1 To à 149,90 € chez Alternate (barré 159,90 €), dans le repère. Historique trop court (3 points) pour juger la remise ; prix correct pour l'étape 3, sans urgence.",
+      "historique": [
+        {
+          "date": "2026-11-26",
+          "prix": 138.99,
+          "marchand": "Amazon.com.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-27",
+          "prix": 138.99,
+          "marchand": "Amazon.com.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-28",
+          "prix": 149.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-29",
+          "prix": 149.9,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        }
+      ],
+      "seconde_chance": null,
+      "autres_offres": [
+        {
+          "prix": 212.96,
+          "marchand": "Amazon.fr",
+          "fiabilite": 3.5,
+          "lien": "https://www.amazon.fr/dp/B0DC8VPSHV",
+          "verifie": true
+        }
+      ]
     },
     {
-     "date": "2026-11-27",
-     "prix": 109.9,
-     "marchand": "Alternate.be",
-     "source": "veille"
+      "id": "ram",
+      "etape": 4,
+      "nom": "RAM DDR5 SO-DIMM 16 Go",
+      "quantite": 1,
+      "meilleur": {
+        "prix": 299.0,
+        "marchand": "Alternate.be",
+        "modele": "Crucial CT16G48C40S5",
+        "lien": "https://www.alternate.be/listing.xhtml?q=CT16G48C40S5",
+        "fiabilite": 4
+      },
+      "ancien_prix_affiche": null,
+      "plus_bas_30j": null,
+      "mediane_90j": null,
+      "verdict": "neutre",
+      "tendance": "stable",
+      "avis": "299 € chez Alternate, bien au-dessus du repère 229 – 240 €. Ailleurs, seulement des vendeurs tiers (Amazon.fr dès 316 €), exclus : attendre.",
+      "historique": [
+        {
+          "date": "2026-11-26",
+          "prix": 299.0,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-27",
+          "prix": 299.0,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        },
+        {
+          "date": "2026-11-29",
+          "prix": 299.0,
+          "marchand": "Alternate.be",
+          "source": "veille"
+        }
+      ],
+      "seconde_chance": null,
+      "autres_offres": []
     }
-   ],
-   "seconde_chance": null,
-   "autres_offres": [
+  ],
+  "marchands": [
     {
-     "prix": 129.95,
-     "marchand": "LDLC.be",
-     "fiabilite": 4.5,
-     "lien": "https://www.ldlc.com/fr-be/fiche/PB00406838.html",
-     "verifie": true
-    }
-   ]
-  },
-  {
-   "id": "ssd",
-   "etape": 3,
-   "nom": "SSD NVMe 1 To",
-   "quantite": 1,
-   "meilleur": {
-    "prix": 149.9,
-    "marchand": "Alternate.be",
-    "fiabilite": 4,
-    "modele": "Kingston NV3 1 To SNV3S/1000G",
-    "lien": "https://www.alternate.be/listing.xhtml?q=SNV3S%2F1000G"
-   },
-   "ancien_prix_affiche": 159.9,
-   "plus_bas_30j": null,
-   "mediane_90j": null,
-   "verdict": "neutre",
-   "tendance": "hausse",
-   "avis": "Amazon.com.be ne vend plus lui-même le Crucial P310 (seulement des vendeurs tiers dès 199,90 €) : le meilleur prix vérifié repasse au Kingston NV3 1 To à 149,90 € chez Alternate (barré 159,90 €), dans le repère. Historique trop court (3 points) pour juger la remise ; prix correct pour l'étape 3, sans urgence.",
-   "historique": [
-    {
-     "date": "2026-11-26",
-     "prix": 138.99,
-     "marchand": "Amazon.com.be",
-     "source": "veille"
+      "nom": "Alternate.be",
+      "fiabilite": 4,
+      "pourquoi": "Avis surtout positifs (livraison rapide, prix bas) ; service après-vente jugé faible."
     },
     {
-     "date": "2026-11-27",
-     "prix": 138.99,
-     "marchand": "Amazon.com.be",
-     "source": "veille"
+      "nom": "Amazon.com.be",
+      "fiabilite": 3,
+      "pourquoi": "Note d'avis basse, mais retours faciles quand l'article est vendu par Amazon."
     },
     {
-     "date": "2026-11-28",
-     "prix": 149.9,
-     "marchand": "Alternate.be",
-     "source": "veille"
-    }
-   ],
-   "seconde_chance": null,
-   "autres_offres": [
-    {
-     "prix": 212.96,
-     "marchand": "Amazon.fr",
-     "fiabilite": 3.5,
-     "lien": "https://www.amazon.fr/dp/B0DC8VPSHV",
-     "verifie": true
-    }
-   ]
-  },
-  {
-   "id": "ram",
-   "etape": 4,
-   "nom": "RAM DDR5 SO-DIMM 16 Go",
-   "quantite": 1,
-   "meilleur": {
-    "prix": 299.0,
-    "marchand": "Alternate.be",
-    "modele": "Crucial CT16G48C40S5",
-    "lien": "https://www.alternate.be/listing.xhtml?q=CT16G48C40S5",
-    "fiabilite": 4
-   },
-   "ancien_prix_affiche": null,
-   "plus_bas_30j": null,
-   "mediane_90j": null,
-   "verdict": "neutre",
-   "tendance": "stable",
-   "avis": "299 € chez Alternate, bien au-dessus du repère 229 – 240 €. Ailleurs, seulement des vendeurs tiers (Amazon.fr dès 316 €), exclus : attendre.",
-   "historique": [
-    {
-     "date": "2026-11-26",
-     "prix": 299.0,
-     "marchand": "Alternate.be",
-     "source": "veille"
+      "nom": "Amazon.fr",
+      "fiabilite": 3.5,
+      "pourquoi": "Avis partagés sur la livraison ; retours simples quand l'article est vendu par Amazon."
     },
     {
-     "date": "2026-11-27",
-     "prix": 299.0,
-     "marchand": "Alternate.be",
-     "source": "veille"
+      "nom": "LDLC.be",
+      "fiabilite": 4.5,
+      "pourquoi": "Très bons avis clients ; litiges de livraison minoritaires."
+    },
+    {
+      "nom": "Coolblue.be",
+      "fiabilite": 4,
+      "pourquoi": "Bons avis ; plaintes récentes sur des retards et le service client."
+    },
+    {
+      "nom": "Bol.com",
+      "fiabilite": 3.5,
+      "pourquoi": "Correct quand vendu par bol ; les vendeurs partenaires sont mal notés."
+    },
+    {
+      "nom": "MediaMarkt.be",
+      "fiabilite": 3.5,
+      "pourquoi": "Bons avis, mais Test-Achats le classe derrière pour livraison, retours et après-vente."
     }
-   ],
-   "seconde_chance": null,
-   "autres_offres": []
-  }
- ],
- "marchands": [
-  {
-   "nom": "Alternate.be",
-   "fiabilite": 4,
-   "pourquoi": "Avis surtout positifs (livraison rapide, prix bas) ; service après-vente jugé faible."
-  },
-  {
-   "nom": "Amazon.com.be",
-   "fiabilite": 3,
-   "pourquoi": "Note d'avis basse, mais retours faciles quand l'article est vendu par Amazon."
-  },
-  {
-   "nom": "Amazon.fr",
-   "fiabilite": 3.5,
-   "pourquoi": "Avis partagés sur la livraison ; retours simples quand l'article est vendu par Amazon."
-  },
-  {
-   "nom": "LDLC.be",
-   "fiabilite": 4.5,
-   "pourquoi": "Très bons avis clients ; litiges de livraison minoritaires."
-  },
-  {
-   "nom": "Coolblue.be",
-   "fiabilite": 4,
-   "pourquoi": "Bons avis ; plaintes récentes sur des retards et le service client."
-  },
-  {
-   "nom": "Bol.com",
-   "fiabilite": 3.5,
-   "pourquoi": "Correct quand vendu par bol ; les vendeurs partenaires sont mal notés."
-  },
-  {
-   "nom": "MediaMarkt.be",
-   "fiabilite": 3.5,
-   "pourquoi": "Bons avis, mais Test-Achats le classe derrière pour livraison, retours et après-vente."
-  }
- ]
+  ]
 }
