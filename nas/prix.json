@@ -1,6 +1,6 @@
 {
   "maj": "2026-11-30",
-  "recommandation": "Commencer par les 2 disques : l'IronWolf 4 To à 209,90 € chez Alternate est dans le repère (205 – 220 €) ; la RAM, à 299 €, est à attendre.",
+  "recommandation": "Commencer par les 2 disques : l'IronWolf 4 To à 209,90 € chez Alternate est dans le repère (205 – 220 €) ; le SSD P310 à 138,99 € chez Amazon.com.be est bon à prendre plus tard s'il reste en stock ; la RAM, à 299 €, est à attendre.",
   "composants": [
     {
       "id": "disques-4to",
@@ -81,7 +81,7 @@
       "mediane_90j": null,
       "verdict": "neutre",
       "tendance": "stable",
-      "avis": "APC BX750MI (prises IEC) à 109,90 € chez Alternate, haut du repère 100 – 110 €. Amazon.com.be l'affiche à 96,01 € vendu par Amazon mais en rupture : à guetter s'il revient en stock. LDLC : 129,95 €.",
+      "avis": "APC BX750MI (prises IEC) à 109,90 € chez Alternate, haut du repère 100 – 110 €. Amazon.com.be l'affiche désormais aussi à 109,90 € vendu par Amazon (plus 96,01 €), toujours en rupture ; LDLC : 129,95 €. Pas de remise en vue, rien ne presse.",
       "historique": [
         {
           "date": "2026-11-26",
@@ -125,18 +125,18 @@
       "nom": "SSD NVMe 1 To",
       "quantite": 1,
       "meilleur": {
-        "prix": 149.9,
-        "marchand": "Alternate.be",
-        "fiabilite": 4,
-        "modele": "Kingston NV3 1 To SNV3S/1000G",
-        "lien": "https://www.alternate.be/listing.xhtml?q=SNV3S%2F1000G"
+        "prix": 138.99,
+        "marchand": "Amazon.com.be",
+        "fiabilite": 3,
+        "modele": "Crucial P310 1 To CT1000P310SSD8",
+        "lien": "https://www.amazon.com.be/dp/B0DC8VPSHV"
       },
-      "ancien_prix_affiche": 159.9,
+      "ancien_prix_affiche": 199.99,
       "plus_bas_30j": 138.99,
-      "mediane_90j": 149.9,
-      "verdict": "neutre",
+      "mediane_90j": 138.99,
+      "verdict": "fausse",
       "tendance": "stable",
-      "avis": "Amazon.com.be ne vend plus lui-même le Crucial P310 (seulement des vendeurs tiers dès 199,90 €) : le meilleur prix vérifié repasse au Kingston NV3 1 To à 149,90 € chez Alternate (barré 159,90 €), dans le repère. Historique trop court (3 points) pour juger la remise ; prix correct pour l'étape 3, sans urgence.",
+      "avis": "Crucial P310 1 To de retour à 138,99 € vendu et expédié par Amazon.com.be (un seul en stock), soit le plus bas de notre historique. Le « prix catalogue » de 199,99 € (-31 %) est gonflé : le prix n'est pas sous la médiane, donc remise affichée trompeuse, mais le prix lui-même est le meilleur vu. Amazon.com.be est noté 3/5 ; l'offre suivante mieux notée est le Kingston NV3 à 149,90 € chez Alternate (4/5).",
       "historique": [
         {
           "date": "2026-11-26",
@@ -164,18 +164,18 @@
         },
         {
           "date": "2026-11-30",
-          "prix": 149.9,
-          "marchand": "Alternate.be",
+          "prix": 138.99,
+          "marchand": "Amazon.com.be",
           "source": "veille"
         }
       ],
       "seconde_chance": null,
       "autres_offres": [
         {
-          "prix": 212.96,
-          "marchand": "Amazon.fr",
-          "fiabilite": 3.5,
-          "lien": "https://www.amazon.fr/dp/B0DC8VPSHV",
+          "prix": 149.9,
+          "marchand": "Alternate.be",
+          "fiabilite": 4,
+          "lien": "https://www.alternate.be/listing.xhtml?q=SNV3S%2F1000G",
           "verifie": true
         }
       ]
