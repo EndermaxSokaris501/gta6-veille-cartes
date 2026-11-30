@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-11-30-profil-criminel",
+    "date": "2026-11-28",
+    "titre": "Rockstar North assume le profil criminel",
+    "source": {
+      "type": "Presse",
+      "nom": "PC Gamer"
+    },
+    "importance": "basse",
+    "statut": "Confirmé",
+    "resume": "Rob Nelson (Rockstar North) défend le système de profil criminel et s'attend à ce que certains joueurs le rejettent. Aucun changement annoncé.",
+    "detail": "Dans une interview à VGC relayée par PC Gamer, Rob Nelson, co-directeur de Rockstar North, explique que le profil criminel « change ce que GTA peut être ». Il le décrit comme un système additionnel qui ouvre de nouveaux choix au joueur. Il reconnaît que certains joueurs le rejetteront. Aucune option pour le désactiver ni aucune retouche n'est annoncée.",
+    "pourToi": "Rien pour intérieurs, objets ou véhicules ; assouplir ce système reste une demande forte des joueurs, donc une piste pour de futurs mods de gameplay.",
+    "liens": [
+      {
+        "label": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
+      }
+    ],
+    "image": "https://cdn.mos.cms.futurecdn.net/vFb5EmxDHT3kC7agWHpMcL-2560-80.png"
+  },
+  {
     "id": "2026-11-26-dmca-take-two",
     "date": "2026-11-24",
     "titre": "Take-Two fait retirer Leonida et 3 007 dépôts GitHub",
