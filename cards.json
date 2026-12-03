@@ -1,5 +1,91 @@
 [
   {
+    "id": "2026-12-03-dmca-7800",
+    "date": "2026-12-01",
+    "titre": "Take-Two retire ~7 800 dépôts de portages PC",
+    "source": {
+      "type": "Presse",
+      "nom": "XDA Developers"
+    },
+    "importance": "moyenne",
+    "statut": "Confirmé",
+    "resume": "Deuxième vague DMCA : 11 avis de Take-Two, environ 7 800 dépôts GitHub de portages PC tirés de la build Xbox fuitée supprimés.",
+    "detail": "Après Leonida et ses 3 007 forks fin novembre, Take-Two a envoyé 11 nouveaux avis DMCA à GitHub. Environ 7 800 dépôts sont tombés, dont VIctory, VIctory-Nvidia, ScarlettPort, Vice-Tay et Vilocity. GitHub a retenu la contrefaçon mais pas le contournement de protection. Quelques forks restent en ligne et des équipes contestent les avis.",
+    "pourToi": "Aucun outil d'extraction ou de format n'est visé, mais tout travail public sur les fichiers de la build fuitée reste exposé : attendre une voie officielle.",
+    "liens": [
+      {
+        "label": "XDA Developers",
+        "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/"
+      },
+      {
+        "label": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-maj-1003",
+    "date": "2026-11-30",
+    "titre": "Mise à jour 1.003.000 : correctifs seulement",
+    "source": {
+      "type": "Presse",
+      "nom": "VideoGamer"
+    },
+    "importance": "basse",
+    "statut": "Confirmé",
+    "resume": "Deuxième patch de GTA 6 sur PS5 et Xbox : missions bloquées, plantages, météo ; aucun contenu nouveau.",
+    "detail": "Rockstar a publié le 30 novembre la Title Update 930.087.001 (1.003.000 sur PS5, 1.0.3.0 sur Xbox). Elle corrige de nombreuses missions qui bloquaient la progression, des plantages et la météo. Elle remet en boutique les articles manquants de l'édition Ultimate. Aucun intérieur, bâtiment ou véhicule nouveau.",
+    "pourToi": "Rien ne change pour intérieurs, objets ou véhicules : les manques réclamés par les joueurs restent ouverts.",
+    "liens": [
+      {
+        "label": "VideoGamer",
+        "url": "https://www.videogamer.com/news/gta-6-update-1-003-000-fixes-story-blockers/"
+      }
+    ],
+    "image": "https://www.videogamer.com/wp-content/uploads/2026/11/news-gta-6-update-1-003-000-fixes-story-blockers.webp"
+  },
+  {
+    "id": "2026-12-03-fonctions-coupees",
+    "date": "2026-11-25",
+    "titre": "La décoration de la maison coupée de GTA 6",
+    "source": {
+      "type": "Presse",
+      "nom": "Dexerto"
+    },
+    "importance": "moyenne",
+    "statut": "Confirmé",
+    "resume": "Rockstar North cite les fonctions coupées : tennis, cinéma, théâtre, artisanat, reptation et décoration de la maison.",
+    "detail": "Rob Nelson et Scott Mitchell (Rockstar North) ont détaillé à PC Games les fonctions retirées du jeu. On y trouve le tennis, les sorties au cinéma et au théâtre, la reptation, l'artisanat et la décoration de la maison. Certaines ne collaient pas à l'histoire ou au gameplay. Rockstar ne dit pas si elles reviendront.",
+    "pourToi": "Meubler et aménager ses intérieurs est un manque assumé : un terrain naturel pour des mods d'intérieurs et des packs d'objets.",
+    "liens": [
+      {
+        "label": "Dexerto",
+        "url": "https://www.dexerto.com/gta/gta-6-devs-reveal-major-gameplay-features-that-didnt-make-the-final-cut-3431334/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-df-veyra",
+    "date": "2026-12-02",
+    "titre": "Digital Foundry teste Veyra, la console vue sur PC",
+    "source": {
+      "type": "YouTube",
+      "nom": "Digital Foundry"
+    },
+    "importance": "basse",
+    "statut": "Avis",
+    "resume": "Veyra capte GTA 6 depuis la console et ajoute de la génération d'images sur PC : plus fluide, mais avec latence.",
+    "detail": "Digital Foundry teste Veyra-NR, une appli qui récupère l'image de la console par carte d'acquisition ou Remote Play. Elle ajoute de la génération d'images sur PC pour viser 60 ou 120 images par seconde. Le rendu peut être très bon, mais la latence et les micro-saccades restent des limites. Ce n'est pas une version PC du jeu.",
+    "pourToi": "Rien de moddable : le jeu tourne toujours sur la console, il faut attendre une vraie version PC.",
+    "liens": [
+      {
+        "label": "Vidéo",
+        "url": "https://www.youtube.com/watch?v=2QsHC1p_hHE"
+      }
+    ],
+    "image": "https://i.ytimg.com/vi/2QsHC1p_hHE/hqdefault.jpg"
+  },
+  {
     "id": "2026-11-30-profil-criminel",
     "date": "2026-11-28",
     "titre": "Rockstar North assume le profil criminel",
