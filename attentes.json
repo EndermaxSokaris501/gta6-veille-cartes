@@ -1,35 +1,35 @@
 {
-  "maj": "2026-12-03",
+  "maj": "2026-12-07",
   "demandes": [
+    {
+      "demande": "Donner un usage à l'argent : acheter commerces, bâtir un empire",
+      "axe": "Autre",
+      "mentions": 28,
+      "lien": "https://www.youtube.com/watch?v=IHJajn322oE"
+    },
     {
       "demande": "Moins de corvées imposées (repas, douche, travaux, jauge de couple)",
       "axe": "Autre",
-      "mentions": 19,
-      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=xbox-series-x"
-    },
-    {
-      "demande": "Acheter des commerces, bâtir un empire : donner un usage à l'argent",
-      "axe": "Autre",
-      "mentions": 17,
-      "lien": "https://www.youtube.com/watch?v=QvcOqyhkXg8"
+      "mentions": 25,
+      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=playstation-5"
     },
     {
       "demande": "Acheter maisons et appartements, plus d'une planque",
       "axe": "Intérieurs",
-      "mentions": 14,
-      "lien": "https://www.youtube.com/watch?v=VUAu5YwBkXM"
+      "mentions": 20,
+      "lien": "https://www.youtube.com/watch?v=Rih9EZsYf_c"
     },
     {
       "demande": "Assouplir ou retirer le système d'honneur",
       "axe": "Autre",
-      "mentions": 10,
-      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=playstation-5"
+      "mentions": 17,
+      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=xbox-series-x"
     },
     {
-      "demande": "Posséder bateaux, avions et hélicoptères (marinas, hangars)",
+      "demande": "Posséder bateaux, avions, hélicoptères (marinas, hangars)",
       "axe": "Véhicules",
-      "mentions": 9,
-      "lien": "https://www.youtube.com/watch?v=QvcOqyhkXg8"
+      "mentions": 12,
+      "lien": "https://www.youtube.com/watch?v=IHJajn322oE"
     }
   ]
 }

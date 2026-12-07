@@ -1,5 +1,93 @@
 [
   {
+    "id": "2026-12-07-sortie-commerciale-pc",
+    "date": "2026-12-01",
+    "titre": "Take-Two évoque une « sortie commerciale » de GTA 6 sur PC",
+    "source": {
+      "type": "Officiel",
+      "nom": "Avis DMCA Take-Two"
+    },
+    "importance": "haute",
+    "statut": "Confirmé",
+    "resume": "Les avis DMCA reprochent aux portages de produire une build PC « avant la sortie commerciale de Take-Two » : première mention écrite par l'éditeur.",
+    "detail": "Dans chacun de ses avis DMCA envoyés à GitHub depuis le 1er décembre, Take-Two écrit que des tiers recompilent les builds console fuitées en une build PC « avant la sortie commerciale de Take-Two ». GamesRadar a relevé la formule le 2 décembre. Ce n'est pas une annonce : aucune date, aucune plateforme précise. La seule piste de calendrier reste le rapport GamesBeat (1er trimestre 2027, sources anonymes).",
+    "pourToi": "Une version PC officielle se dessine, donc à terme un terrain pour les intérieurs, objets et véhicules ; pas de date pour s'organiser.",
+    "liens": [
+      {
+        "label": "GamesRadar",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+      },
+      {
+        "label": "Avis DMCA (GitHub)",
+        "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md"
+      }
+    ],
+    "image": "https://cdn.mos.cms.futurecdn.net/7GMWduYvHNCyQpEDcNjMch-1920-80.jpg"
+  },
+  {
+    "id": "2026-12-07-dmca-vague3",
+    "date": "2026-12-03",
+    "titre": "Troisième vague DMCA : ~3 000 dépôts de portages retirés",
+    "source": {
+      "type": "Officiel",
+      "nom": "GitHub DMCA"
+    },
+    "importance": "moyenne",
+    "statut": "Confirmé",
+    "resume": "10 nouveaux avis de Take-Two le 3/12 : Copperframe (AMD), VIctory-macOS, TuxBox (Linux), OpenScarlett, Xbox2Windows… réseaux de forks compris.",
+    "detail": "Après Leonida (3 007 dépôts) et la vague du 1er décembre (~7 800), Take-Two a déposé 10 avis le 3 décembre. GitHub a retiré environ 3 000 dépôts, forks compris, dont Copperframe et VIctory-RDNA (portage pour cartes AMD), VIctory-macOS, TuxBox (Linux), OpenScarlett et Xbox2Windows. Les avis citent les builds Xbox et PS5 fuitées. GitHub retient la contrefaçon mais pas le contournement de protection.",
+    "pourToi": "Tout travail public sur les binaires fuités est retiré ; les outils de format comme Sollumz ne sont pas visés : attendre la voie officielle.",
+    "liens": [
+      {
+        "label": "Avis du 3/12 (GitHub)",
+        "url": "https://github.com/github/dmca/tree/master/2026/12"
+      }
+    ],
+    "image": "https://opengraph.githubassets.com/1/github/dmca"
+  },
+  {
+    "id": "2026-12-07-sollumz-shift-a",
+    "date": "2026-12-06",
+    "titre": "Sollumz main : props et fragments via Shift+A",
+    "source": {
+      "type": "Outil",
+      "nom": "Sollumz"
+    },
+    "importance": "haute",
+    "statut": "Confirmé",
+    "resume": "7 commits sur main : ajout de drawables et fragments depuis des primitives (Shift+A), gizmos dans le viewport, feu « Taxi Light » pour les .yft.",
+    "detail": "La branche principale de Sollumz a reçu 7 commits depuis la v2.9.1 (pas encore de nouvelle version). On peut créer un drawable ou un fragment directement depuis une primitive dans le menu Shift+A de Blender. Les gizmos Sollumz passent dans le popover du viewport et les menus Add/File peuvent être masqués. Un correctif ajoute l'ID de feu « Taxi Light » manquant pour les véhicules.",
+    "pourToi": "Créer un prop ou un fragment devient plus rapide ; le correctif des feux sert aux taxis et véhicules de service faits maison.",
+    "liens": [
+      {
+        "label": "Commits Sollumz",
+        "url": "https://github.com/Sollumz/Sollumz/commits/main"
+      }
+    ],
+    "image": "https://opengraph.githubassets.com/1/Sollumz/Sollumz"
+  },
+  {
+    "id": "2026-12-07-df-interieurs",
+    "date": "2026-12-05",
+    "titre": "Digital Foundry : les intérieurs, grand saut de GTA 6",
+    "source": {
+      "type": "YouTube",
+      "nom": "Digital Foundry"
+    },
+    "importance": "moyenne",
+    "statut": "Avis",
+    "resume": "Des centaines d'intérieurs visitables, plus de 100 bars, des rayons qui partagent un même kit d'objets ; lien avec le mode en ligne supposé.",
+    "detail": "Digital Foundry juge que les intérieurs sont le plus gros progrès du monde ouvert de GTA 6 par rapport à GTA 5. La vidéo parle de centaines d'intérieurs visitables, dont plus de 100 bars selon l'annuaire du jeu. Les rayons des magasins réutilisent largement les mêmes articles, signe d'un kit d'objets partagé. Le lien avec un futur GTA 6 Online est une supposition de l'auteur.",
+    "pourToi": "Le jeu est déjà dense en intérieurs : un mod d'intérieur devra viser ce qui reste fermé ou ce que les joueurs réclament (hôtels, maisons de fin de jeu).",
+    "liens": [
+      {
+        "label": "Vidéo",
+        "url": "https://www.youtube.com/watch?v=AksworosRdM"
+      }
+    ],
+    "image": "https://i.ytimg.com/vi/AksworosRdM/hqdefault.jpg"
+  },
+  {
     "id": "2026-12-03-dmca-7800",
     "date": "2026-12-01",
     "titre": "Take-Two retire ~7 800 dépôts de portages PC",
