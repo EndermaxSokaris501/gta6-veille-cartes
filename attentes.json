@@ -1,35 +1,35 @@
 {
-  "maj": "2026-12-07",
+  "maj": "2026-12-10",
   "demandes": [
     {
       "demande": "Donner un usage à l'argent : acheter commerces, bâtir un empire",
       "axe": "Autre",
-      "mentions": 28,
-      "lien": "https://www.youtube.com/watch?v=IHJajn322oE"
+      "mentions": 41,
+      "lien": "https://www.youtube.com/watch?v=sQtSr8pVIQs"
     },
     {
       "demande": "Moins de corvées imposées (repas, douche, travaux, jauge de couple)",
       "axe": "Autre",
-      "mentions": 25,
-      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=playstation-5"
+      "mentions": 29,
+      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=xbox-series-x"
     },
     {
       "demande": "Acheter maisons et appartements, plus d'une planque",
       "axe": "Intérieurs",
-      "mentions": 20,
-      "lien": "https://www.youtube.com/watch?v=Rih9EZsYf_c"
+      "mentions": 29,
+      "lien": "https://www.youtube.com/watch?v=oJin0GyVlNU"
     },
     {
       "demande": "Assouplir ou retirer le système d'honneur",
       "axe": "Autre",
-      "mentions": 17,
-      "lien": "https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/?platform=xbox-series-x"
+      "mentions": 20,
+      "lien": "https://www.youtube.com/watch?v=sQtSr8pVIQs"
     },
     {
       "demande": "Posséder bateaux, avions, hélicoptères (marinas, hangars)",
       "axe": "Véhicules",
-      "mentions": 12,
-      "lien": "https://www.youtube.com/watch?v=IHJajn322oE"
+      "mentions": 16,
+      "lien": "https://www.youtube.com/watch?v=RZHSb84nEVk"
     }
   ]
 }

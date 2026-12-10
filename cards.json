@@ -1,5 +1,51 @@
 [
   {
+    "id": "2026-12-10-maj-1003001",
+    "date": "2026-12-08",
+    "titre": "Mise à jour 1.003.001 : correctifs seulement",
+    "source": {
+      "type": "Presse",
+      "nom": "PlayStation LifeStyle"
+    },
+    "importance": "basse",
+    "statut": "Confirmé",
+    "resume": "Patch de moins de 1 Go (PS5, Xbox) : missions bloquées, sauvegarde auto, modèles invisibles, LOD. Aucun contenu nouveau.",
+    "detail": "Rockstar a déployé le 8 décembre la mise à jour 1.003.001 (1.0.3.1 sur Xbox). Elle corrige trois missions (Fully Catered, Power Play, The Cartel Heist), la fiabilité de la sauvegarde automatique, la brume de chaleur, des modèles de joueur invisibles et des LOD qui apparaissent brusquement. Un joueur ne reste plus bloqué dans Joey's Mod Shop. Aucune activité, aucun bâtiment ni véhicule n'est ajouté.",
+    "pourToi": "Aucun intérieur, objet ni véhicule ajouté : les manques signalés par les joueurs (propriétés, concessions, hôtels) restent des pistes de mods.",
+    "liens": [
+      {
+        "label": "Notes de mise à jour (PlayStation LifeStyle)",
+        "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+      }
+    ],
+    "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/11/gta-6-ps5-update.jpg?w=1024"
+  },
+  {
+    "id": "2026-12-10-nick-anim-editor",
+    "date": "2026-12-09",
+    "titre": "Nick Anim Editor : animations .ycd dans le navigateur",
+    "source": {
+      "type": "Outil",
+      "nom": "Forum Cfx.re"
+    },
+    "importance": "basse",
+    "statut": "Confirmé",
+    "resume": "Éditeur d'animations GTA V / FiveM gratuit et open source : images clés, import de .ycd, export direct en ressource FiveM.",
+    "detail": "Publié le 9 décembre sur le forum Cfx.re, Nick Anim Editor v1.0.0 est un éditeur d'animations par images clés qui tourne dans le navigateur (React, Three.js). Il importe et modifie les dictionnaires .ycd binaires, propose des squelettes humains et de chien, une scène à deux personnages et des accessoires de référence. Il exporte en un clic une ressource FiveM prête à charger. L'outil est tout neuf : sa fiabilité reste à vérifier.",
+    "pourToi": "Permet d'animer des personnages autour d'un objet ou dans un intérieur (poses, scènes) sans passer par Blender ni 3ds Max.",
+    "liens": [
+      {
+        "label": "Annonce sur le forum Cfx.re",
+        "url": "https://forum.cfx.re/t/5443066"
+      },
+      {
+        "label": "Dépôt GitHub",
+        "url": "https://github.com/Nick-TheDev/Nick-Anim-Editor---Fivem"
+      }
+    ],
+    "image": "https://opengraph.githubassets.com/1/Nick-TheDev/Nick-Anim-Editor---Fivem"
+  },
+  {
     "id": "2026-12-07-sortie-commerciale-pc",
     "date": "2026-12-01",
     "titre": "Take-Two évoque une « sortie commerciale » de GTA 6 sur PC",
